@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="icon" href="icon.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cozy Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand"><a href="#">Cozy Café</a></div>
+            <nav class="nav">
+                <button id="menuToggle" class="menu-toggle" aria-expanded="false">☰</button>
+                <ul id="navList" class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Warm Drinks, Warmer Moments</h1>
+            <p>Handcrafted coffee, freshly baked pastries, and a cozy corner for your thoughts.</p>
+            <a href="#menu" class="btn">See Our Menu</a>
+        </div>
+    </section>
+
+    <main>
+        <section id="menu" class="menu-section container">
+            <h2>Our Favorites</h2>
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=800&auto=format&fit=crop"
+                        alt="Latte">
+                    <h3>Classic Latte</h3>
+                    <p>Silky steamed milk and bold espresso.</p>
+                    <p class="price">$4.50</p>
+                </article>
+
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop"
+                        alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>Foamy top and deep-roast espresso.</p>
+                    <p class="price">$4.00</p>
+                </article>
+
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop"
+                        alt="Pastry">
+                    <h3>Warm Croissant</h3>
+                    <p>Buttery, flaky, baked fresh daily.</p>
+                    <p class="price">$3.25</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about container">
+            <h2>About Us</h2>
+            <p>We are a small, independent cafe focused on quality beans, seasonal pastries, and creating a comfortable
+                space where neighbors meet. Bring a book or bring a friend — everyone is welcome.</p>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h2>Contact & Reservations</h2>
+            <form id="contactForm" class="contact-form">
+                <input type="text" id="name" placeholder="Your name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <textarea id="message" placeholder="Message or reservation request"></textarea>
+                <button type="submit" class="btn">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Cozy Café — Made with warmth.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
